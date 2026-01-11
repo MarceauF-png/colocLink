@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Accueil – ColocLink</title>
+</head>
+<body class="bg-gray-100">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white/80 backdrop-blur border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex h-16 items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="h-9 w-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white font-bold">C</div>
+                <span class="text-lg font-semibold text-gray-800 hover:text-indigo-600 transition">ColocLink</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
+                <a href="logements.html" class="hover:text-indigo-600 transition">Logements</a>
+                <a href="colocataires.html" class="hover:text-indigo-600 transition">Colocataires</a>
+                <a href="messages.html" class="hover:text-indigo-600 transition">Messages</a>
+                <a href="profil.html" class="hover:text-indigo-600 transition">Profil</a>
+            </div>
+            <button id="burger" class="md:hidden rounded-lg p-2 hover:bg-gray-100">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== MENU MOBILE ===== -->
+<div id="mobileMenu" class="hidden md:hidden bg-white border-b">
+    <div class="px-6 py-4 flex flex-col gap-4 text-gray-700">
+        <a href="logements.html" class="hover:text-indigo-600">Logements</a>
+        <a href="colocataires.html" class="hover:text-indigo-600">Colocataires</a>
+        <a href="messages.html" class="hover:text-indigo-600">Messages</a>
+        <a href="profil.html" class="hover:text-indigo-600">Profil</a>
+        <a href="trouver-coloc.html" class="mt-2 rounded-xl bg-indigo-600 px-4 py-2 text-white text-sm font-semibold">Trouver une coloc</a>
+    </div>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="bg-indigo-50 py-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Bienvenue sur ColocLink</h1>
+        <p class="text-gray-600 mb-8">Le réseau social de la colocation : trouvez des colocataires compatibles avant même d’emménager.</p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <a href="colocataires.html" class="rounded-xl bg-indigo-600 px-6 py-3 text-white font-semibold text-lg hover:bg-indigo-700 transition">Voir les profils</a>
+            <a href="logements.html" class="rounded-xl border border-indigo-600 px-6 py-3 text-indigo-600 font-semibold text-lg hover:bg-indigo-50 transition">Explorer les logements</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SECTIONS D'INFORMATION ================= -->
+<section class="max-w-7xl mx-auto px-6 py-16 grid gap-12 md:grid-cols-3">
+
+    <div class="bg-white rounded-2xl shadow-sm p-6 text-center">
+        <div class="mb-4 h-12 w-12 mx-auto bg-indigo-100 rounded-full flex items-center justify-center text-indigo-600 font-bold">1</div>
+        <h3 class="text-lg font-semibold text-gray-800 mb-2">Recherche facile</h3>
+        <p class="text-gray-600 text-sm">Filtrez logements et profils selon vos critères rapidement et facilement.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm p-6 text-center">
+        <div class="mb-4 h-12 w-12 mx-auto bg-indigo-100 rounded-full flex items-center justify-center text-indigo-600 font-bold">2</div>
+        <h3 class="text-lg font-semibold text-gray-800 mb-2">Sélection fiable</h3>
+        <p class="text-gray-600 text-sm">Tous les profils et logements sont vérifiés pour garantir des colocations de qualité.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm p-6 text-center">
+        <div class="mb-4 h-12 w-12 mx-auto bg-indigo-100 rounded-full flex items-center justify-center text-indigo-600 font-bold">3</div>
+        <h3 class="text-lg font-semibold text-gray-800 mb-2">Décision éclairée</h3>
+        <p class="text-gray-600 text-sm">Comparez les options et choisissez les colocataires ou logements qui vous correspondent.</p>
+    </div>
+
+</section>
+
+<!-- ================= PROFILS RÉCENTS ================= -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-2xl font-semibold text-gray-800 mb-6">Profils récents</h2>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" id="listeProfils">
+        <!-- Les cartes de profils réels seront injectées ici via JS -->
+    </div>
+</section>
+
+<script src="burger.js"></script>
+<script src="colocataires.js"></script>
+</body>
+</html>
+
